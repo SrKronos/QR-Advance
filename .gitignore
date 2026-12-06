@@ -1,0 +1,36 @@
+# Flutter / Dart
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec_overrides.yaml
+
+# IDE (contienen rutas locales del equipo)
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+
+# Android: rutas del SDK local y claves de firma
+local.properties
+key.properties
+*.jks
+*.keystore
+
+# Secretos
+.env
+.env.*
+
+# Datos generados: se regeneran con tool/dump_frames.dart (~60 MB)
+demo/frames/
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
